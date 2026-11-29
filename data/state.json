@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "generatedAt": "2026-11-28T08:47:29.441Z",
+  "generatedAt": "2026-11-29T08:31:48.131Z",
   "timezone": "Asia/Shanghai",
   "latestDate": "2026-07-01",
   "games": [
@@ -3470,7 +3470,7 @@
   "reports": {
     "weekly": {
       "title": "周报",
-      "generatedAt": "2026-11-28T08:47:29.441Z",
+      "generatedAt": "2026-11-29T08:31:48.131Z",
       "range": {
         "start": "2026-11-16",
         "end": "2026-11-22",
@@ -3486,7 +3486,7 @@
     },
     "monthly": {
       "title": "月报",
-      "generatedAt": "2026-11-28T08:47:29.441Z",
+      "generatedAt": "2026-11-29T08:31:48.131Z",
       "range": {
         "start": "2026-10-01",
         "end": "2026-10-31",
@@ -3534,13 +3534,13 @@
     {
       "source": "APKCombo strategy playwright",
       "ok": true,
-      "extracted": 3
+      "extracted": 2
     },
     {
       "source": "Google Play games",
       "url": "https://play.google.com/store/games?device=phone",
       "ok": true,
-      "extracted": 7
+      "extracted": 9
     },
     {
       "source": "APKCombo strategy",
