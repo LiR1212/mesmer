@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-01T17:12:43.518Z",
+  "generatedAt": "2026-12-02T22:34:52.361Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -122,8 +122,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-32-snake-clash-4-6-star-pw",
-      "name": "32 蛇冲突 (Snake Clash) 街机 4.6 star",
+      "id": "hot50-25-snake-clash-4-6-star-pw",
+      "name": "25 蛇冲突 (Snake Clash) 街机 4.6 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 16,
@@ -146,8 +146,8 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-38-tank-busters-cannon-battle-4-4-star-pw",
-      "name": "38 Tank Busters: Cannon Battle 动作 4.4 star",
+      "id": "hot50-41-tank-busters-cannon-battle-4-4-star-pw",
+      "name": "41 Tank Busters: Cannon Battle 动作 4.4 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 19,
@@ -242,8 +242,8 @@
       "listType": "hot50"
     },
     {
-      "id": "newLaunch-top-lords-20-pw",
-      "name": "Top Lords 下载次数 20",
+      "id": "newLaunch-top-lords-24-pw",
+      "name": "Top Lords 下载次数 24",
       "source": "APKCombo strategy playwright",
       "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
       "rank": 1,
@@ -258,27 +258,11 @@
       "listType": "newLaunch"
     },
     {
-      "id": "newLaunch-onestate-rp-role-play-life-72-pw",
-      "name": "OneState RP - Role Play Life 下载次数 72",
-      "source": "APKCombo strategy playwright",
-      "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
-      "rank": 3,
-      "listType": "newLaunch"
-    },
-    {
-      "id": "newLaunch-onestate-rp-role-play-life-pw",
-      "name": "OneState RP - Role Play Life",
-      "source": "APKCombo strategy playwright",
-      "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
-      "rank": 4,
-      "listType": "newLaunch"
-    },
-    {
       "id": "newLaunch-top-lords-game-spark-pte-ltd-pw",
       "name": "Top Lords GAME SPARK PTE. LTD. ·",
       "source": "APKCombo strategy playwright",
       "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
-      "rank": 5,
+      "rank": 3,
       "listType": "newLaunch"
     }
   ],
@@ -291,7 +275,7 @@
     {
       "source": "APKCombo strategy playwright",
       "ok": true,
-      "extracted": 5
+      "extracted": 3
     }
   ]
 }
