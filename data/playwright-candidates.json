@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-02T22:34:52.361Z",
+  "generatedAt": "2026-12-04T01:54:18.317Z",
   "candidates": [
     {
       "id": "hot50-merge-dragons-4-4-star-pw",
@@ -122,32 +122,32 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-25-snake-clash-4-6-star-pw",
-      "name": "25 蛇冲突 (Snake Clash) 街机 4.6 star",
+      "id": "hot50-39-warline-sniper-squad-4-9-star-pw",
+      "name": "39 Warline: Sniper Squad 4.9 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 16,
       "listType": "hot50"
     },
     {
-      "id": "hot50-snake-clash-4-6-star-pw",
-      "name": "蛇冲突 (Snake Clash) 街机 4.6 star",
+      "id": "hot50-warline-sniper-squad-4-9-star-pw",
+      "name": "Warline: Sniper Squad 4.9 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 17,
       "listType": "hot50"
     },
     {
-      "id": "hot50-snake-clash-pw",
-      "name": "蛇冲突 (Snake Clash)",
+      "id": "hot50-warline-sniper-squad-pw",
+      "name": "Warline: Sniper Squad",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 18,
       "listType": "hot50"
     },
     {
-      "id": "hot50-41-tank-busters-cannon-battle-4-4-star-pw",
-      "name": "41 Tank Busters: Cannon Battle 动作 4.4 star",
+      "id": "hot50-40-tank-busters-cannon-battle-4-4-star-pw",
+      "name": "40 Tank Busters: Cannon Battle 动作 4.4 star",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 19,
@@ -226,24 +226,24 @@
       "listType": "hot50"
     },
     {
-      "id": "hot50-9-kings-4-6-star-pw",
-      "name": "9 Kings 4.6 star",
+      "id": "hot50-zombie-survival-td-pw",
+      "name": "Zombie Survival TD 模拟",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 29,
       "listType": "hot50"
     },
     {
-      "id": "hot50-9-kings-pw",
-      "name": "播放《9 Kings》",
+      "id": "hot50-zombie-survival-td-pw",
+      "name": "Zombie Survival TD",
       "source": "Google Play games playwright",
       "sourceUrl": "https://play.google.com/store/games?device=phone",
       "rank": 30,
       "listType": "hot50"
     },
     {
-      "id": "newLaunch-top-lords-24-pw",
-      "name": "Top Lords 下载次数 24",
+      "id": "newLaunch-top-lords-28-pw",
+      "name": "Top Lords 下载次数 28",
       "source": "APKCombo strategy playwright",
       "sourceUrl": "https://apkcombo.com/zh/game/strategy/",
       "rank": 1,
